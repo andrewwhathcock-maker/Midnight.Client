@@ -13,9 +13,9 @@ The Menu Includes Multiple Categories, Each With Different Mods And Options. I'v
 ## Features
 
 - Custom Holdable Menu
-- Multiple Mod Categories
+- Multiple Catagories
 - Custom Menu Interface
-- Different Mods And Options
+- Lots Of Mods
 - Android Native Library
 - More Features Planned
 
